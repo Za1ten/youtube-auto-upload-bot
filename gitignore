@@ -1,0 +1,22 @@
+# Credentials — never commit these
+client_secrets.json
+youtube_token.pickle
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.mp4
+*.mov
+*.avi
+*.tmp
