@@ -31,6 +31,8 @@ from google.auth.transport.requests import Request
 import pickle
 import json
 import re
+from dotenv import load_dotenv
+load_dotenv()
 
 # ──────────────────────────────────────────────────────────────────────────────
 # Configuration
