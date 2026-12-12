@@ -1,4 +1,17 @@
+<div align="center">
+
 # YouTube Auto-Upload Bot
+
+**Send a video to Telegram, get it on YouTube with an AI-written title, description and hashtags.**
+
+![Python](https://img.shields.io/badge/Python_3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![YouTube](https://img.shields.io/badge/YouTube_Data_API_v3-FF0000?style=flat-square&logo=youtube&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+</div>
 
 A Telegram bot that uses **Gemini AI** to analyze video content and automatically upload videos to YouTube with SEO-optimized metadata — all with a single message.
 
@@ -50,7 +63,7 @@ Bot  →  Video Scheduled
 |------|---------|
 | Python 3.11+ | Core language |
 | python-telegram-bot | Telegram bot framework |
-| Google Gemini API | AI video frame analysis |
+| Google Gemini API (`google-genai`) | AI video frame analysis |
 | YouTube Data API v3 | Video upload & scheduling |
 | OpenCV | Frame extraction from video |
 
@@ -63,6 +76,7 @@ youtube-auto-upload-bot/
 ├── client_secrets.json     # YouTube OAuth credentials (not committed)
 ├── .env.example            # Environment variables template
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
@@ -71,7 +85,7 @@ youtube-auto-upload-bot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/youtube-auto-upload-bot
+git clone https://github.com/Za1ten/youtube-auto-upload-bot
 cd youtube-auto-upload-bot
 ```
 
@@ -154,4 +168,4 @@ All settings are at the top of `bot.py`:
 
 ## License
 
-MIT License — feel free to use and modify.
+[MIT](LICENSE): feel free to use and modify.

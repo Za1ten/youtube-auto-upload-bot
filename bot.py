@@ -4,7 +4,7 @@ Telegram bot that analyzes video content using Gemini AI and automatically
 uploads videos to YouTube with SEO-optimized titles, descriptions, and hashtags.
 
 Author: Nurdaulet Kulmaganbetov
-GitHub: github.com/nurdaulet
+GitHub: github.com/Za1ten/youtube-auto-upload-bot
 """
 
 import os
